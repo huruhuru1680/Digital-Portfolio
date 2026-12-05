@@ -26,7 +26,7 @@ const plainContacts = [email, ...profiles.map(({ url }) => url.replace(/^https?:
       height={600}
       width={600}
       src={image}
-      alt={name}
+      alt=""
     />
     <div class="pointer-events-none absolute -inset-2" aria-hidden="true">
       <div
@@ -51,9 +51,15 @@ const plainContacts = [email, ...profiles.map(({ url }) => url.replace(/^https?:
   <div class="flex flex-col gap-1">
     <h1 class="text-4xl font-bold tracking-tight print:text-3xl">{name}</h1>
     <p class="text-lg font-medium text-skin-hue">{label}</p>
+    <p class="text-sm text-gray-300">Availabe for freelance work from January</p>
   </div>
 
-  <div class="flex flex-wrap gap-2 print:hidden">
+  <div class="flex w-[560px] items-center justify-between gap-4 rounded-xl bg-skin-button-accent px-5 py-3 text-skin-inverted print:hidden">
+    <span class="whitespace-nowrap font-semibold">Open to new projects. Let's build something great together!</span>
+    <a href={`mailto:${email}`} class="whitespace-nowrap rounded-lg bg-white/20 px-3 py-1 text-sm font-medium">Hire me</a>
+  </div>
+
+  <div class="flex flex-nowrap gap-2 print:hidden">
     <a
       href="/Masood_CV.pdf"
       download="Masood_CV.pdf"
